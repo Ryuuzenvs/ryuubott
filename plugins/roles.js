@@ -23,7 +23,7 @@ async function handle(sock, messageInfo) {
 
 📌 *4. OWNER*
 • *Akses:* Mengendalikan bot, menggunakan fitur khusus administrasi bot.
-• *Benefit:* - Bisa mengubah status user lain (addstats).
+• *Benefit:* - Bisa mengubah status user lain.
   - Hak untuk menjual ulang layanan bot secara terbatas.
 • *Cara Dapatkan:* Membeli lisensi/role Owner ke Founder.
 

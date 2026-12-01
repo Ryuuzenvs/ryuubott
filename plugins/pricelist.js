@@ -1,7 +1,7 @@
 import { sendMessageWithMention } from "../lib/utils.js";
 
 // Sesuaikan isi array ini dengan key kategori best seller kamu
-const BEST_SELLER = ["prem","owner","jadibot", "bikinbot", "panel", "custom"];
+const BEST_SELLER = ["prem","owner","bot", "", "panel", "custom"];
 
 // Daftar kategori pricelist
 const categories = {
@@ -102,6 +102,22 @@ const categories = {
 ㅤㅤ ·  ✦ㅤ🖇꯭  ׁ  *1 Bulan* :   *Rp.15.000*
 ㅤㅤ ·  ✦ㅤ🖇꯭  ׁ  *6 Bulan* :   *Rp.50.000*
 `.trim(),
+
+  bot: `
+✦. *PAKET BOT*
+     .. 📌
+   · ✦  🖇 *V1 (Ryuu Server)* :
+       1 Hari: *Rp.500*  
+       1 Minggu: *Rp.2.000*
+       1 Bulan: *Rp.5.000* 
+       6 Bulan: *Rp.30.000*
+       1 Tahun: *Rp.55.000*
+   · ✦  🖇 *V2 (Server Private)* : *Rp.7.500/bln*
+   · ✦  🖇 *V3 (Server Private + Server Private2)* : *Rp.11.500/bln*
+   · ✦  🖇 *V4 (Server Private + full fitur)* : *Rp.14.500/bln*
+   · ✦  🖇 *V5 (Server Private2 + full fitur)* : *Rp.18.000/bln*
+`.trim(),
+
 
   bikinbot: `
 ..    ▓⃞💰 *𝗣𝗥𝗜𝗖𝗘𝗟𝗜𝗦𝗧 𝗕𝗜𝗞𝗜𝗡 𝗕𝗢𝗧*

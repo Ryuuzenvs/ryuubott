@@ -56,7 +56,7 @@ export default {
 
     handle,
 
-    Commands: ["qris", "qr", "pay"],
+    Commands: ["qris", "qr", "pay", "qrisryuu"],
 
     OnlyPremium: false,
 

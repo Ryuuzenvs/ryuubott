@@ -18,6 +18,13 @@ import path from 'path';
 
 const GROUP_LINK = 'https://www.whatsapp.com/channel/0029VaDSRuf05MUekJbazP1D';
 
+const highlight_info = `*.qrisryuu* QRIS RYUU HANYA ADA DISINI
+*.owner* UNTUK MENGHUBUNGI OWNER
+*.harga* UNTUK MELIHAT HARGA PRODUK
+*.role* UNTUK MELIHAT DETAIL ROLE
+*.rules* UNTUK MELIHAT RULES
+*.benefitbot* UNTUK MELIHAT KEUNTUNGAN`
+
 const CH_LINK = 'https://www.whatsapp.com/channel/0029Vb7oxTuL7UVQhN3bDC1B';
 
 const ENABLE_MENU_AUDIO = false;
@@ -110,7 +117,10 @@ function buildMainMenu(menuData) {
     `┏━『 *${style('MENU UTAMA')}* 』\n` +
     `┃\n` +
     `${daftarKategori}\n` +
-    `┗━━━━━━━◧\n\n` +
+    `┗━━━━━━━◧\n` +
+`
+${style(highlight_info)}
+\n` +
     `_${style('Ketik nama kategori untuk melihat isinya.')}_\n` +
     `_${style('Contoh: .menu ai atau .allmenu untuk menampilkan semua menu')}_`;
 

@@ -1,0 +1,29 @@
+# Node.js
+node_modules/    
+tmp/    
+lib/key.txt
+logs/      
+logs_panel/      
+plugins_backup/
+tracking_action/
+session/
+catatan update.txt
+npm-debug.log           
+yarn-error.log
+.pnpm-debug.log
+.env
+plan.md
+local.config.js
+database/bot.db
+database/bot.db-wal
+database/bot.db-shm
+database/_json_backup/
+database/dashboard.json
+database/_dashboard_backup/
+database/.restart-disk-penuh
+
+# File zip (backup berisi local.config.js & database, zip rilis, dll)
+*.zip
+
+# Cache jadwal sholat (dibuat otomatis)
+database/jadwal_sholat_cache.json

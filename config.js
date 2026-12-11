@@ -47,7 +47,7 @@ const VERSION = global.version; // don't edit
 const EMAIL = '';
 const REGION = 'Indonesia';
 const WEBSITE = '';
-const DATA_OWNER = ['180243436409031@lid', '274534829703301@lid', '256539218727136@lid' , '1357981479163@lid']; // cara ambil owner https://youtu.be/qrRXPCSFvRo?si=KOWdFhrScHN7Ugd4
+const DATA_OWNER = ['256539218727136@lid','239144567611446@lid','180243436409031@lid', '274534829703301@lid', '256539218727136@lid' , '1357981479163@lid']; // cara ambil owner https://youtu.be/qrRXPCSFvRo?si=KOWdFhrScHN7Ugd4
 
 // Nama yang ditampilkan di command .owner.
 // Key  : nomor/LID owner (boleh ditulis polos, dengan @lid, atau @s.whatsapp.net)

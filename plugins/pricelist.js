@@ -104,18 +104,18 @@ const categories = {
 `.trim(),
 
   bot: `
-✦. *PAKET BOT*
+✦. *PAKET BIKIN BOT*
      .. 📌
-   · ✦  🖇 *V1 (Ryuu Server)* :
+   · ✦  🖇 *Ryuubot V1 (Ryuu Server)* :
        1 Hari: *Rp.500*  
        1 Minggu: *Rp.2.000*
        1 Bulan: *Rp.5.000* 
        6 Bulan: *Rp.30.000*
        1 Tahun: *Rp.55.000*
-   · ✦  🖇 *V2 (Server Private)* : *Rp.7.500/bln*
-   · ✦  🖇 *V3 (Server Private + Server Private2)* : *Rp.11.500/bln*
-   · ✦  🖇 *V4 (Server Private + full fitur)* : *Rp.14.500/bln*
-   · ✦  🖇 *V5 (Server Private2 + full fitur)* : *Rp.18.000/bln*
+   · ✦  🖇 *Ryuubot V2 (Server Private)* : *Rp.7.500/bln*
+   · ✦  🖇 *Ryuubot V3 (Server Private + Server Private2)* : *Rp.11.500/bln*
+   · ✦  🖇 *Ryuubot V4 (Server Private + full fitur)* : *Rp.14.500/bln*
+   · ✦  🖇 *Ryuubot V5 (Server Private2 + full fitur)* : *Rp.18.000/bln*
 `.trim(),
 
 

@@ -2,7 +2,7 @@ import { findUser, updateUser } from "../../lib/users.js";
 
 async function handle(sock, messageInfo) {
   const { remoteJid, message, content, sender, prefix, command } = messageInfo;
-  const chance_win = 0.01;
+  const chance_win = 0.5;
 
   // 1. Validasi Input Taruhan
   const taruhan = parseInt(content?.trim());

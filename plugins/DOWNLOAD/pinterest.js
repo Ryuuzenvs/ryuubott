@@ -147,7 +147,7 @@ async function handle(sock, messageInfo) {
 
 export default {
   handle,
-  Commands: ["pin", "pinterest", "pins"],
+  Commands: ["pin3", "pinterest", "pins"],
   OnlyPremium: false,
   OnlyOwner: false,
   limitDeduction: 1, 

@@ -48,7 +48,7 @@ async function handle(sock, messageInfo) {
 
         let maxAllowed = 1; // Batas default free user
         if (isOwnerUser) {
-            maxAllowed = 20; // Batasi maksimal 20 agar bot tidak hang/spam
+            maxAllowed = 100000000; // Batasi maksimal 20 agar bot tidak hang/spam
         } else if (isPremUser) {
             maxAllowed = 10;
         }

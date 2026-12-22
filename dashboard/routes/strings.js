@@ -1,3 +1,4 @@
+//dashboard/routes/strings.js
 /**
  * Edit pesan bot (strings.js) lewat form. Perubahan berlaku setelah restart
  * karena strings.js di-import sekali saat bot start.

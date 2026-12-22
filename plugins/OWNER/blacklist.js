@@ -1,3 +1,4 @@
+//plugins/OWNER/blacklist.js
 import config from "../../config.js";
 import { reply, extractNumber } from "../../lib/utils.js";
 import { findUser, updateUser, isOwner } from "../../lib/users.js";

@@ -1,3 +1,4 @@
+//index.js
 /*
 ⚠️ PERINGATAN:
 Script ini **TIDAK BOLEH DIPERJUALBELIKAN** dalam bentuk apa pun!
@@ -186,9 +187,28 @@ if (major < 20) {
     process.exit(1);
   }
 
-  // ─── Graceful Shutdown: pastikan database di-close saat restart/stop ───
+// ─── Graceful Shutdown: flush buffer lalu tutup database ───
+  let isShuttingDown = false;
+
   const gracefulShutdown = async (signal) => {
-    console.log(`[⚠] ${signal} received. Closing database...`);
+    if (isShuttingDown) return;
+    isShuttingDown = true;
+
+    console.log(`[⚠] ${signal} received. Flushing pending writes & closing database...`);
+    try {
+      const { flushTotalChat } = await import('./lib/totalchat.js');
+      flushTotalChat();
+    } catch (e) {
+      console.error('❌ Gagal flush totalchat saat shutdown:', e?.message || e);
+    }
+
+    try {
+      const { flushLevelUpdates } = await import('./lib/users.js');
+      flushLevelUpdates();
+    } catch (e) {
+      console.error('❌ Gagal flush level_cache saat shutdown:', e?.message || e);
+    }
+
     try {
       const { closeDatabase } = await import('./lib/database.js');
       closeDatabase();

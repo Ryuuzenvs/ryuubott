@@ -1,3 +1,4 @@
+//plugins/GROUP/ultah.js
 import { simpanUltah } from '../../lib/ultahGrup.js';
 
 async function handle(sock, messageInfo) {

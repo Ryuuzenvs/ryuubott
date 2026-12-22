@@ -1,3 +1,4 @@
+//plugins/OWNER/add global badword.js
 import { addBadword, updateBadword, findBadword } from "../../lib/badword.js";
 
 async function handle(sock, messageInfo) {

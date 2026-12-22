@@ -1,3 +1,4 @@
+//dashboard/lib/stringsForm.js
 /**
  * stringsForm.js - Edit pesan bot di strings.js lewat form per kategori.
  *

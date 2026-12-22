@@ -1,3 +1,4 @@
+//plugins/GROUP/claim.js
 import { findUser, updateUser } from '../../lib/users.js';
 import { formatRemainingTime } from '../../lib/utils.js';
 

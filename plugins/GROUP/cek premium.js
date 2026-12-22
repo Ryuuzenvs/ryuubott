@@ -1,3 +1,4 @@
+//plugins/GROUP/cek premium.js
 import { findUser } from '../../lib/users.js';
 
 async function handle(sock, messageInfo) {

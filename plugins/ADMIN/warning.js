@@ -1,3 +1,4 @@
+//plugins/ADMIN/warning.js
 const batasPeringatan = 3;
 
 import mess from "../../strings.js";

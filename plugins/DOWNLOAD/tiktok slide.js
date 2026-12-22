@@ -1,3 +1,4 @@
+//plugins/DOWNLOAD/tiktok slide.js
 const limit = 4; // jumlah gambar yang di kirim
 
 import ApiAutoresbotModule from "api-autoresbot";

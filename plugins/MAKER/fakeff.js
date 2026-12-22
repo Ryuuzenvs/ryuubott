@@ -1,3 +1,4 @@
+//plugins/MAKER/fakeff.js
 import mess from '../../strings.js';
 import { logCustom } from '../../lib/logger.js';
 import { ambilGambarMaker } from '../../lib/maker.js';

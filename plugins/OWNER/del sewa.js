@@ -1,3 +1,4 @@
+//plugins/OWNER/del sewa.js
 import { deleteSewa } from "../../lib/sewa.js";
 
 async function handle(sock, messageInfo) {

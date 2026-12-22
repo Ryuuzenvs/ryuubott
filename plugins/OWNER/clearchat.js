@@ -1,3 +1,4 @@
+//plugins/OWNER/clearchat.js
 async function delay(duration) {
   return new Promise((resolve) => setTimeout(resolve, duration * 1000));
 }

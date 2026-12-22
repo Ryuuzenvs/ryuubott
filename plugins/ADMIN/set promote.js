@@ -1,3 +1,4 @@
+//plugins/ADMIN/set promote.js
 import { setPromote } from "../../lib/participants.js";
 import { getGroupMetadata } from "../../lib/cache.js";
 import mess from "../../strings.js";

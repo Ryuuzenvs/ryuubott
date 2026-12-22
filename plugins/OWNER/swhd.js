@@ -1,3 +1,4 @@
+//plugins/OWNER/swhd.js
 /**
  * .swhd - kembalikan file yang dikirim sebagai DOCUMENT menjadi media biasa
  * (video / foto / stiker / audio) tanpa kompresi WhatsApp.

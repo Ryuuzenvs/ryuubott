@@ -1,3 +1,4 @@
+//plugins/OWNER/add premium.js
 import { findUser, updateUser } from '../../lib/users.js';
 import { sendMessageWithMention, convertToJid } from '../../lib/utils.js';
 

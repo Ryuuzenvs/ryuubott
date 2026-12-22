@@ -1,3 +1,4 @@
+//plugins/OWNER/buat story.js
 import { downloadQuotedMedia, downloadMedia } from '../../lib/utils.js';
 import fs from 'fs';
 import { readUsers } from '../../lib/users.js';

@@ -1,3 +1,4 @@
+//plugins/GAMES/tictactoe.js
 import mess from "../../strings.js";
 import {
   addUser,

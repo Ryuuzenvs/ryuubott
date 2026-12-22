@@ -1,3 +1,4 @@
+//handle/MODE ON/handler.js
 import fs from 'fs';
 import path from 'path';
 import { findGroup } from '../../lib/group.js';
@@ -689,12 +690,14 @@ async function handleModeOn(sock, messageInfo) {
       }
     }
 
-    // Deteksi anti-spam
-    if (!isAdmin && typeof fitur.antispamchat === 'boolean' && fitur.antispamchat) {
-      const result = spamDetection(senderLid);
+    // Deteksi anti-spam (aktif saat fitur.antispamchat === true)
+    if (!isAdmin && fitur?.antispamchat === true) {
+      const spamKey = senderLid || sender;
+      const result = spamDetection(spamKey);
+
       if (result.status === 'warning') {
         if (mess.handler.antispamchat) {
-          let warningMessage = mess.handler.antispamchat
+          const warningMessage = mess.handler.antispamchat
             .replace('@sender', `@${sender.split('@')[0]}`)
             .replace('@warning', result.totalWarnings)
             .replace('@totalwarning', config.SPAM.warning);
@@ -709,24 +712,24 @@ async function handleModeOn(sock, messageInfo) {
 
       if (result.status === 'blocked') {
         if (mess.handler.antispamchat2) {
-          let warningMessage = mess.handler.antispamchat2.replace(
+          const warningMessage = mess.handler.antispamchat2.replace(
             '@sender',
             `@${senderLid.split('@')[0]}`,
           );
           await sendText(warningMessage, true);
         }
 
-        // Ambil tindakan berdasarkan konfigurasi
-        const spamAction = config.SPAM.action.toLowerCase().trim();
+        const spamAction = String(config?.SPAM?.action || '').toLowerCase().trim();
 
         try {
-          if (user) {
-            const [docId, userData] = user;
+          if (user && spamAction) {
             await handleAction(spamAction, senderLid);
           }
         } catch (error) {
           console.error('Terjadi kesalahan saat memproses tindakan spam:', error);
           await sendText('❗ _Terjadi kesalahan, tindakan spam gagal._');
+        } finally {
+          resetSpamState(spamKey);
         }
 
         return false;

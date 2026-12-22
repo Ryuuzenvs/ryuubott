@@ -1,3 +1,4 @@
+//plugins/OWNER/update zapo.js
 import { reply } from "../../lib/utils.js";
 import fs from "fs";
 import { execSync } from "child_process";

@@ -1,3 +1,4 @@
+//plugins/OWNER/unaccall.js
 import { unaccAll } from '../../lib/accGroups.js';
 
 async function handle(sock, messageInfo) {

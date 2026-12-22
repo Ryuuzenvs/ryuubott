@@ -1,3 +1,4 @@
+//plugins/AI/imagine.js
 import { reply } from '../../lib/utils.js';
 import mess from '../../strings.js';
 import axios from 'axios';

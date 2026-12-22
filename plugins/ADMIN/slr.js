@@ -1,3 +1,4 @@
+//plugins/ADMIN/slr.js
 import mess from "../../strings.js";
 import { addSlr } from "../../lib/slr.js";
 import { getGroupMetadata } from "../../lib/cache.js";

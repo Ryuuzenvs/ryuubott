@@ -1,3 +1,4 @@
+//plugins/MAKER/bratcustom.js
 import ApiAutoresbotModule from 'api-autoresbot';
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 import config from '../../config.js';

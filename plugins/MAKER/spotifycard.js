@@ -1,3 +1,4 @@
+//plugins/MAKER/spotifycard.js
 import mess from '../../strings.js';
 import { logCustom } from '../../lib/logger.js';
 import {

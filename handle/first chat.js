@@ -1,3 +1,4 @@
+//handle/first chat.js
 const respondedSenders = new Set();
 import { getGreeting } from '../lib/utils.js';
 

@@ -1,3 +1,4 @@
+//plugins/ADMIN/list noabsen.js
 import { findAbsen, pesertaSudahAbsen } from "../../lib/absen.js";
 import { sendMessageWithMention } from "../../lib/utils.js";
 import mess from "../../strings.js";

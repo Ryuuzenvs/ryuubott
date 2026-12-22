@@ -1,3 +1,4 @@
+//plugins/GROUP/set akun.js
 import { findUser, updateUser } from '../../lib/users.js';
 
 async function handle(sock, messageInfo) {

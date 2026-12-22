@@ -1,3 +1,4 @@
+//plugins/TOOLS/cekid.js
 async function handle(sock, messageInfo) {
   const { remoteJid, message, mentionedJid, content } = messageInfo;
 

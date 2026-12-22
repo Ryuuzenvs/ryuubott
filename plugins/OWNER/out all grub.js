@@ -1,3 +1,4 @@
+//plugins/OWNER/out all grub.js
 import { groupFetchAllParticipating } from "../../lib/cache.js";
 
 async function handle(sock, messageInfo) {

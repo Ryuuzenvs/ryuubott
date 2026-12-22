@@ -1,3 +1,4 @@
+//plugins/OWNER/sewabotid.js
 import { addSewa, findSewa } from "../../lib/sewa.js";
 import config from "../../config.js";
 import { selisihHari, hariini } from "../../lib/utils.js";

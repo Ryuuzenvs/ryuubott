@@ -1,3 +1,4 @@
+//plugins/TOOLS/lorem.js
 import { reply } from "../../lib/utils.js";
 
 function loremIpsum(e) {

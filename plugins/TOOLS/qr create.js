@@ -1,3 +1,4 @@
+//plugins/TOOLS/qr create.js
 import qrcode from "qrcode";
 
 import mess from "../../strings.js";

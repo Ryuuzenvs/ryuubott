@@ -1,3 +1,4 @@
+//plugins/ISLAMI/surah.js
 import { forceConvertToM4a } from "../../lib/utils.js";
 
 async function handle(sock, messageInfo) {

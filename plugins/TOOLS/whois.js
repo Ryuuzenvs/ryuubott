@@ -1,3 +1,4 @@
+//plugins/TOOLS/whois.js
 import whois from "whois";
 import { promisify } from "util";
 

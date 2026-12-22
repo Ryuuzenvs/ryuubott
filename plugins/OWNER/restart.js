@@ -1,3 +1,4 @@
+//plugins/OWNER/restart.js
 import fs from 'fs';
 import { exec } from 'child_process';
 

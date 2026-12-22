@@ -1,3 +1,4 @@
+//plugins/ADMIN/set demote.js
 import { setDemote } from "../../lib/participants.js";
 import { getGroupMetadata } from "../../lib/cache.js";
 import mess from "../../strings.js";

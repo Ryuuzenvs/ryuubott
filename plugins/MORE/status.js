@@ -1,3 +1,4 @@
+//plugins/MORE/status.js
 import { reply } from '../../lib/utils.js';
 import { findGroup } from '../../lib/group.js';
 import { isAccGroup, listAccGroups } from '../../lib/accGroups.js';

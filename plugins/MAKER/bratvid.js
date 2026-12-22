@@ -1,3 +1,4 @@
+//plugins/MAKER/bratvid.js
 import axios from "axios"; // Gunakan axios untuk tembak endpoint gratis
 import config from "../../config.js";
 import { sendImageAsSticker } from "../../lib/exif.js";

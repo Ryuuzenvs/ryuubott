@@ -1,3 +1,4 @@
+//plugins/STORE/reset list.js
 import { resetGroupData } from "../../lib/utils.js";
 import { getGroupMetadata } from "../../lib/cache.js";
 import { deleteCache, clearCache } from "../../lib/globalCache.js";

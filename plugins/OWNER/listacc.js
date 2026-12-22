@@ -1,3 +1,4 @@
+//plugins/OWNER/listacc.js
 import { listAccGroups, isAccGroup } from '../../lib/accGroups.js';
 import { simpanPilihan } from '../../lib/accPilihan.js';
 import { groupFetchAllParticipating } from '../../lib/cache.js';

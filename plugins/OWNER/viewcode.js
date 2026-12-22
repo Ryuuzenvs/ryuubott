@@ -1,3 +1,4 @@
+//plugins/OWNER/viewcode.js
 import { reply } from "../../lib/utils.js";
 import fs from "fs";
 import path from "path";

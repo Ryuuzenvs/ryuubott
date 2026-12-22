@@ -1,3 +1,4 @@
+//plugins/GAMES/suit.js
 import mess from '../../strings.js';
 import { addUser, removeUser, getUser, isUserPlaying } from '../../database/temporary_db/suit.js';
 import { sendTextWithMentions, convertToJid } from '../../lib/utils.js';

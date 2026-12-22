@@ -1,3 +1,4 @@
+//plugins/GROUP/getpic.js
 import mess from "../../strings.js";
 import { getProfilePictureUrl } from "../../lib/cache.js";
 

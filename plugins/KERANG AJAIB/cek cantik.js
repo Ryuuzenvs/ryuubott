@@ -1,3 +1,4 @@
+//plugins/KERANG AJAIB/cek cantik.js
 import config from '../../config.js';
 import { sendMessageWithMention, extractNumber, convertToJid } from '../../lib/utils.js';
 

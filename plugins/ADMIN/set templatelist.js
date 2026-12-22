@@ -1,3 +1,4 @@
+//plugins/ADMIN/set templatelist.js
 import { setTemplateList } from "../../lib/participants.js";
 import { getGroupMetadata } from "../../lib/cache.js";
 import mess from "../../strings.js";

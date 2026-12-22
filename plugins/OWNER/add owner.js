@@ -1,3 +1,4 @@
+//plugins/OWNER/add owner.js
 import { reply } from '../../lib/utils.js';
 import { addOwner } from '../../lib/users.js';
 

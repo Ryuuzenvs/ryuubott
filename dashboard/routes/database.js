@@ -1,3 +1,4 @@
+//dashboard/routes/database.js
 /**
  * Kelola database SQLite (database/bot.db).
  *

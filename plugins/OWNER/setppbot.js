@@ -1,3 +1,4 @@
+//plugins/OWNER/setppbot.js
 import { downloadQuotedMedia, downloadMedia } from "../../lib/utils.js";
 import config from "../../config.js";
 import path from "path";

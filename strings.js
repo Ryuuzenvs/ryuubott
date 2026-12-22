@@ -1,3 +1,4 @@
+//strings.js
 /*
 ⚠️ PERINGATAN:
 Script ini **TIDAK BOLEH DIPERJUALBELIKAN** dalam bentuk apa pun!

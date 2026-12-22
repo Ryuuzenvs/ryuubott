@@ -1,3 +1,4 @@
+//plugins/OWNER/total sewa.js
 import { listSewa } from "../../lib/sewa.js";
 
 async function handle(sock, messageInfo) {

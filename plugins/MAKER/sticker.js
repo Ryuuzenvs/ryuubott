@@ -1,3 +1,4 @@
+//plugins/MAKER/sticker.js
 import { downloadQuotedMedia, downloadMedia } from "../../lib/utils.js";
 import { sendImageAsSticker } from "../../lib/exif.js";
 import config from "../../config.js";

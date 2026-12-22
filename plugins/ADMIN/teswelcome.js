@@ -1,3 +1,4 @@
+//plugins/ADMIN/teswelcome.js
 import { getGroupMetadata, getProfilePictureUrl } from "../../lib/cache.js";
 import { checkMessage, getWelcomeMedia } from "../../lib/participants.js";
 import config from "../../config.js";

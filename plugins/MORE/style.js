@@ -1,3 +1,4 @@
+//plugins/MORE/style.js
 import { reply, style } from "../../lib/utils.js";
 
 async function handle(sock, messageInfo) {

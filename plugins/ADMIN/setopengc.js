@@ -1,3 +1,4 @@
+//plugins/ADMIN/setopengc.js
 import { setGroupSchedule, setJadwalTeks, getJadwalTeks } from '../../lib/participants.js';
 import { getGroupMetadata, pesertaAdalahAdmin } from '../../lib/cache.js';
 import { isOwner } from '../../lib/users.js';

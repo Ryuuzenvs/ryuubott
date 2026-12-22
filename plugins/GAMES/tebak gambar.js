@@ -1,3 +1,4 @@
+//plugins/GAMES/tebak gambar.js
 import ApiAutoresbotModule from "api-autoresbot";
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 

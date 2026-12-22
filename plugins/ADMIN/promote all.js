@@ -1,3 +1,4 @@
+//plugins/ADMIN/promote all.js
 // PROMOTE: Menjadikan semua anggota menjadi admin
 import mess from "../../strings.js";
 import { sendMessageWithMention } from "../../lib/utils.js";

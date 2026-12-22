@@ -1,3 +1,4 @@
+//plugins/ISLAMI/azan.js
 function getGreeting() {
   const now = new Date();
   const utcHours = now.getUTCHours(); // Jam UTC

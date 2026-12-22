@@ -1,3 +1,4 @@
+//plugins/TOOLS/ping.js
 import axios from 'axios';
 
 const TIMEOUT_MS = 10000;

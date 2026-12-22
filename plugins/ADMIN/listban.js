@@ -1,3 +1,4 @@
+//plugins/ADMIN/listban.js
 import mess from "../../strings.js";
 import { getUserBlockList } from "../../lib/group.js";
 import { getGroupMetadata } from "../../lib/cache.js";

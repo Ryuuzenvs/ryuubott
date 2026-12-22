@@ -1,3 +1,4 @@
+//plugins/MAKER/bratprem.js
 import axios from "axios"; // Tambahkan axios untuk fetch buffer dari URL baru
 import config from "../../config.js";
 import { sendImageAsSticker } from "../../lib/exif.js";

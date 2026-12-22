@@ -1,3 +1,4 @@
+//plugins/ADMIN/antilink.js
 import mess from '../../strings.js';
 import { getGroupMetadata } from '../../lib/cache.js';
 

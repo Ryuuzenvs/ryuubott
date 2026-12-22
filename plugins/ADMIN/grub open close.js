@@ -1,3 +1,4 @@
+//plugins/ADMIN/grub open close.js
 import mess from "../../strings.js";
 import { getGroupMetadata } from "../../lib/cache.js";
 import { applyGroupToggle } from "../../lib/groupOpenClose.js";

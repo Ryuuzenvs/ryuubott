@@ -1,3 +1,4 @@
+//plugins/ADMIN/silent.js
 import { setSilent, removeSilent, cekSilent, listSilent } from '../../lib/silent.js';
 import { getGroupMetadata, pesertaAdalahAdmin, nomorDari } from '../../lib/cache.js';
 import { isOwner } from '../../lib/users.js';

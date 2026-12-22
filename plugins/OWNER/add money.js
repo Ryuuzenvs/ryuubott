@@ -1,3 +1,4 @@
+//plugins/OWNER/add money.js
 import { findUser, updateUser } from '../../lib/users.js';
 import { sendMessageWithMention } from '../../lib/utils.js';
 

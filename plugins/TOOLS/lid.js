@@ -1,3 +1,4 @@
+//plugins/TOOLS/lid.js
 import { hasOwner } from '../../lib/users.js';
 
 async function handle(sock, messageInfo) {

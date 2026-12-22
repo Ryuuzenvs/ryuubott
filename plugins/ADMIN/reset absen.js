@@ -1,3 +1,4 @@
+//plugins/ADMIN/reset absen.js
 import { resetAbsen } from "../../lib/absen.js";
 import mess from "../../strings.js";
 import { getGroupMetadata, pesertaAdalahAdmin } from "../../lib/cache.js";

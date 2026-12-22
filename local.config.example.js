@@ -1,3 +1,4 @@
+//local.config.example.js
 /*
 Contoh override lokal. Salin file ini menjadi local.config.js lalu isi
 pengaturan yang ingin diganti di komputer Anda. local.config.js tidak ikut

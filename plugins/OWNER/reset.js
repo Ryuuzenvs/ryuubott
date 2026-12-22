@@ -1,3 +1,4 @@
+//plugins/OWNER/reset.js
 import { reset } from "../../lib/utils.js";
 import { updateSocket } from "../../lib/scheduled.js";
 import { clearCache } from "../../lib/globalCache.js";

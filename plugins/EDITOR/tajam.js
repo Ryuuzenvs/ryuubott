@@ -1,3 +1,4 @@
+//plugins/EDITOR/tajam.js
 import fs from "fs";
 import sharp from "sharp";
 import mess from "../../strings.js";

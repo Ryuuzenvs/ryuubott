@@ -1,3 +1,4 @@
+//plugins/ADMIN/set open close.js
 import mess from "../../strings.js";
 import { getGroupMetadata, pesertaAdalahAdmin } from "../../lib/cache.js";
 import { isOwner } from "../../lib/users.js";

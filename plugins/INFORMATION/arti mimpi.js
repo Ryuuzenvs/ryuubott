@@ -1,3 +1,4 @@
+//plugins/INFORMATION/arti mimpi.js
 import ApiAutoresbotModule from "api-autoresbot";
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 

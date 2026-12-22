@@ -1,3 +1,4 @@
+//dashboard/routes/custom.js
 /**
  * Custom: ganti gambar menu (database/assets/allmenu.jpg) dan audio sapaan
  * (database/audio/*.opus). Bot membaca file-file ini setiap kali dipakai,

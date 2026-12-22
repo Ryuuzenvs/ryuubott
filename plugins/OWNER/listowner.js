@@ -1,3 +1,4 @@
+//plugins/OWNER/listowner.js
 import { sendMessageWithMention } from "../../lib/utils.js";
 import { listOwner, getOwnerDurationDetails } from "../../lib/users_ryuu_helper.js";
 

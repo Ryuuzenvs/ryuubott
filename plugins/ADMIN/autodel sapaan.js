@@ -1,3 +1,4 @@
+//plugins/ADMIN/autodel sapaan.js
 import { setAutoDelete, getAutoDelete } from '../../lib/participants.js';
 import { getGroupMetadata, pesertaAdalahAdmin } from '../../lib/cache.js';
 import { isOwner } from '../../lib/users.js';

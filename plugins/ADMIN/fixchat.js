@@ -1,3 +1,4 @@
+//plugins/ADMIN/fixchat.js
 import mess from "../../strings.js";
 import { getGroupMetadata } from "../../lib/cache.js";
 

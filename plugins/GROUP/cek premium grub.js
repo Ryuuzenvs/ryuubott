@@ -1,3 +1,4 @@
+//plugins/GROUP/cek premium grub.js
 import { findGroup } from '../../lib/group.js';
 
 async function handle(sock, messageInfo) {

@@ -1,3 +1,4 @@
+//plugins/OWNER/migrasi.js
 import { runMigration } from '../../lib/migrate.js';
 
 async function handle(sock, messageInfo) {

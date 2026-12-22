@@ -1,3 +1,4 @@
+//plugins/ADMIN/total chat - reset.js
 import mess from "../../strings.js";
 import { resetTotalChatPerGroup } from "../../lib/totalchat.js";
 import { sendMessageWithMention } from "../../lib/utils.js";

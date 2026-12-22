@@ -1,3 +1,4 @@
+//plugins/MAKER/ttp.js
 import ApiAutoresbotModule from "api-autoresbot";
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 

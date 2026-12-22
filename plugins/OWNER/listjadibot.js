@@ -1,3 +1,4 @@
+//plugins/OWNER/listjadibot.js
 import fs from "fs";
 import path from "path";
 

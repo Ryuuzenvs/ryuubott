@@ -1,3 +1,4 @@
+//plugins/GAMES/snakes.js
 const DATABASE = {}; // Simpan game di RAM
 
 const MONEY_MENANG = 100;

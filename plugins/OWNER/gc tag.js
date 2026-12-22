@@ -1,3 +1,4 @@
+//plugins/OWNER/gc tag.js
 import { getGroupMetadata } from "../../lib/cache.js";
 import { downloadQuotedMedia, downloadMedia } from "../../lib/utils.js";
 import fs from "fs";

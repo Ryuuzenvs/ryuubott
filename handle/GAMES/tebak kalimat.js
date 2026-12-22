@@ -1,3 +1,4 @@
+//handle/GAMES/tebak kalimat.js
 import { removeUser, getUser, isUserPlaying } from '../../database/temporary_db/tebak kalimat.js';
 import { addUser, updateUser, deleteUser, findUser } from '../../lib/users.js';
 import mess from '../../strings.js';

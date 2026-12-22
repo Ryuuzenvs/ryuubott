@@ -1,3 +1,4 @@
+//plugins/menu.js
 // plugins/menu.js
 
 import menuProxy, { loadMenuOnce } from '../database/menu.js';

@@ -1,3 +1,4 @@
+//plugins/GROUP/resetultah.js
 import mess from '../../strings.js';
 import { getGroupMetadata, pesertaAdalahAdmin } from '../../lib/cache.js';
 import { isOwner, getAllUsersWithBirthday, updateUser } from '../../lib/users.js';

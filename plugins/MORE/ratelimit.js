@@ -1,3 +1,4 @@
+//plugins/MORE/ratelimit.js
 import config from "../../config.js";
 
 async function handle(sock, messageInfo) {

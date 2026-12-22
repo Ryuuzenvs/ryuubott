@@ -1,3 +1,4 @@
+//plugins/OWNER/upswgc.js
 import crypto from 'node:crypto';
 import { toZapoContent } from '../../lib/zapo/content.js';
 import fs from 'fs';

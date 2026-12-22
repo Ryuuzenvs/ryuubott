@@ -1,3 +1,4 @@
+//dashboard/lib/files.js
 /**
  * files.js - Helper file untuk dashboard: pengaman path, cek sintaks, backup.
  */

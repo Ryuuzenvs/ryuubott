@@ -1,3 +1,4 @@
+//plugins/ADMIN/promote.js
 // PROMOTE: Menjadikan users ke admin
 
 import mess from "../../strings.js";

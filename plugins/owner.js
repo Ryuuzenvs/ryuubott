@@ -1,3 +1,4 @@
+//plugins/owner.js
 import { sendMessageWithMention, convertToJid } from '../lib/utils.js';
 import { listOwner } from '../lib/users.js';
 import config from '../config.js';

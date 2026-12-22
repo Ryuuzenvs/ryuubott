@@ -1,3 +1,4 @@
+//plugins/STORE/renamelist.js
 import { updateKeyword } from "../../lib/list.js";
 import { getGroupMetadata } from "../../lib/cache.js";
 import mess from "../../strings.js";

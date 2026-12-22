@@ -1,3 +1,4 @@
+//plugins/PANEL/find user.js
 import { findUserByEmail, panelReady } from "../../lib/panel.js";
 
 async function handle(sock, messageInfo) {

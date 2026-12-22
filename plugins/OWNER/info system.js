@@ -1,3 +1,4 @@
+//plugins/OWNER/info system.js
 import axios from "axios";
 import { getServerSpecs } from "../../lib/startup.js";
 

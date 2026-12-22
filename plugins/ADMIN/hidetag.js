@@ -1,3 +1,4 @@
+//plugins/ADMIN/hidetag.js
 import mess from '../../strings.js';
 import { downloadQuotedMedia, downloadMedia } from '../../lib/utils.js';
 import fs from 'fs/promises';

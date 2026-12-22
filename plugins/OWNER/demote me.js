@@ -1,3 +1,4 @@
+//plugins/OWNER/demote me.js
 // DEMOTEME: Menjadikan owner ke member jika bot sudah admin
 
 import mess from "../../strings.js";

@@ -1,3 +1,4 @@
+//plugins/TOOLS/qr detect.js
 import { downloadQuotedMedia, downloadMedia, reply, style } from '../../lib/utils.js';
 import config from '../../config.js';
 import fs from 'fs';

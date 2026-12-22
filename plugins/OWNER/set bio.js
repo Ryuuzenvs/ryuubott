@@ -1,3 +1,4 @@
+//plugins/OWNER/set bio.js
 async function handle(sock, messageInfo) {
   const { remoteJid, message, content, prefix, command } = messageInfo;
 

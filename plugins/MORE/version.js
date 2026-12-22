@@ -1,3 +1,4 @@
+//plugins/MORE/version.js
 import { reply } from "../../lib/utils.js";
 import { createRequire } from "module";
 

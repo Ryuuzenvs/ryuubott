@@ -1,3 +1,4 @@
+//plugins/GAMES/tebak bendera.js
 import ApiAutoresbotModule from "api-autoresbot";
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 

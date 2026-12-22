@@ -1,3 +1,4 @@
+//plugins/MAKER/fakestory.js
 import mess from '../../strings.js';
 import { logCustom } from '../../lib/logger.js';
 import { ambilGambarMaker, ambilFotoProfil } from '../../lib/maker.js';

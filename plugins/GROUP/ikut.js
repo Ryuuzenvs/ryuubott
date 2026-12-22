@@ -1,3 +1,4 @@
+//plugins/GROUP/ikut.js
 async function handle(sock, messageInfo) {
   try {
     const { isGroup } = messageInfo;

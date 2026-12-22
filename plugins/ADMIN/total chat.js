@@ -1,3 +1,4 @@
+//plugins/ADMIN/total chat.js
 import mess from "../../strings.js";
 import { getTotalChatPerGroup } from "../../lib/totalchat.js";
 import { sendMessageWithMention } from "../../lib/utils.js";

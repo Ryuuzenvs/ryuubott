@@ -1,3 +1,4 @@
+//plugins/PANEL/save user.js
 import { saveUser, panelReady } from "../../lib/panel.js";
 
 async function handle(sock, messageInfo) {

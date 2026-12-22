@@ -1,3 +1,4 @@
+//plugins/AI/ai image generator.js
 const PROMPTS = {
   tobotak: `
 Make the person in this image naturally bald.

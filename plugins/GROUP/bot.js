@@ -1,3 +1,4 @@
+//plugins/GROUP/bot.js
 async function handle(sock, messageInfo) {
   const { remoteJid, isGroup, message } = messageInfo;
   if (!isGroup) return; // Only Grub

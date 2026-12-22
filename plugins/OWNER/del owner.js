@@ -1,3 +1,4 @@
+//plugins/OWNER/del owner.js
 import { reply } from "../../lib/utils.js";
 import { delOwner } from "../../lib/users.js";
 

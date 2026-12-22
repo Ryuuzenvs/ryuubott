@@ -1,3 +1,4 @@
+//plugins/OWNER/toadmin.js
 import { getGroupMetadata } from "../../lib/cache.js";
 
 async function handle(sock, messageInfo) {

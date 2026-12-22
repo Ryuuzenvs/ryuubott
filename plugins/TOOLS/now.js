@@ -1,3 +1,4 @@
+//plugins/TOOLS/now.js
 import moment from "moment-timezone";
 
 async function handle(sock, messageInfo) {

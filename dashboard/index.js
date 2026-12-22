@@ -1,3 +1,4 @@
+//dashboard/index.js
 /**
  * Dashboard web Resbot — kelola database, config.js, dan file lewat browser.
  *

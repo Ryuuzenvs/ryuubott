@@ -1,3 +1,4 @@
+//plugins/PANEL/create user.js
 import { createUser, saveUser ,panelReady } from "../../lib/panel.js";
 import { random } from "../../lib/utils.js";
 

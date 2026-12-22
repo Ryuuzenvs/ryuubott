@@ -1,3 +1,4 @@
+//plugins/TOOLS/qris.js
 import { reply } from "../../lib/utils.js";
 
 import fs from "fs";

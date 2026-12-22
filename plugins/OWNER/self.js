@@ -1,3 +1,4 @@
+//plugins/OWNER/self.js
 import { findGroup, updateGroup, deleteGroup } from "../../lib/group.js";
 
 async function handle(sock, messageInfo) {

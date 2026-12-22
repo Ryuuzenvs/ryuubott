@@ -1,3 +1,4 @@
+//plugins/GAMES/cek kodam.js
 import fs from 'fs/promises';
 import path from 'path';
 import ApiAutoresbotModule from 'api-autoresbot';

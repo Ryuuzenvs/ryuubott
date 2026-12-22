@@ -1,3 +1,4 @@
+//plugins/ADMIN/demote all.js
 // DEMOTE ALL: Menjadikan semua admin menjadi user biasa
 import mess from "../../strings.js";
 import { sendMessageWithMention } from "../../lib/utils.js";

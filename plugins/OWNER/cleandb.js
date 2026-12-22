@@ -1,3 +1,4 @@
+//plugins/OWNER/cleandb.js
 import { reply } from "../../lib/utils.js";
 import { resetMemberOld } from "../../lib/users.js";
 import { readGroup, replaceGroup } from "../../lib/group.js";

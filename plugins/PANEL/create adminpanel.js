@@ -1,3 +1,4 @@
+//plugins/PANEL/create adminpanel.js
 import { createUser, saveUser, panelReady } from "../../lib/panel.js";
 
 async function handle(sock, messageInfo) {

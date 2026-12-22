@@ -1,3 +1,4 @@
+//plugins/OWNER/backuptele.js
 /**
  * .backuptele - Kirim file backup project ke Telegram.
  *

@@ -1,3 +1,4 @@
+//plugins/PANEL/list server.js
 import { listServer, panelReady } from "../../lib/panel.js";
 
 async function handle(sock, messageInfo) {

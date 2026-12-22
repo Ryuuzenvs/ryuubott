@@ -1,3 +1,4 @@
+//plugins/MAKER/wmprem.js
 import fs from 'fs';
 import { downloadQuotedMedia, downloadMedia } from '../../lib/utils.js';
 

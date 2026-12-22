@@ -1,3 +1,4 @@
+//plugins/ADMIN/on.js
 import { findGroup, updateGroup } from '../../lib/group.js';
 import { getGroupMetadata } from '../../lib/cache.js';
 import { updateSocket } from '../../lib/scheduled.js';

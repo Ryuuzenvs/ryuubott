@@ -1,3 +1,4 @@
+//plugins/ISLAMI/niatsholat.js
 // Data niat sholat
 const niatShalat = {
   subuh: {

@@ -1,3 +1,4 @@
+//plugins/pricelist.js
 import { sendMessageWithMention } from "../lib/utils.js";
 
 // Sesuaikan isi array ini dengan key kategori best seller kamu

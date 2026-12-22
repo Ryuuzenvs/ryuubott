@@ -1,3 +1,4 @@
+//plugins/OWNER/resetmoney.js
 import { resetMoney } from "../../lib/users.js";
 
 async function handle(sock, messageInfo) {

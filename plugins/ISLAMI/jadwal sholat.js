@@ -1,3 +1,4 @@
+//plugins/ISLAMI/jadwal sholat.js
 import { logCustom } from "../../lib/logger.js";
 import { getJadwalSholatLengkap } from "../../lib/features.js";
 import { isServerBusyError } from "../../lib/apiClient.js";

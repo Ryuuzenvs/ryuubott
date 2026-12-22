@@ -1,3 +1,4 @@
+//plugins/GAMES/dare.js
 import { readFileAsBuffer } from "../../lib/fileHelper.js";
 import path from "path";
 import { fileURLToPath } from "url";

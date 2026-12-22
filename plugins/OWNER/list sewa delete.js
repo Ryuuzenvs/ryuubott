@@ -1,3 +1,4 @@
+//plugins/OWNER/list sewa delete.js
 import { listSewa, deleteSewa } from "../../lib/sewa.js";
 import { selisihHari } from "../../lib/utils.js";
 import { groupFetchAllParticipating } from "../../lib/cache.js";

@@ -1,3 +1,4 @@
+//dashboard/public/app.js
 'use strict';
 
 // ═══ Ikon (SVG garis, tanpa library) ═══════════════════

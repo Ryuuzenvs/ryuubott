@@ -1,3 +1,4 @@
+//plugins/PANEL/reset server.js
 import { listServer, deleteServer, panelReady } from "../../lib/panel.js";
 
 async function handle(sock, messageInfo) {

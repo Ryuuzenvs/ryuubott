@@ -1,3 +1,4 @@
+//plugins/MAKER/sprem.js
 async function handle(sock, messageInfo) {
   const { remoteJid, message, isQuoted, prefix, command } = messageInfo;
 

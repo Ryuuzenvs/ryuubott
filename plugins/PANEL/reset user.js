@@ -1,3 +1,4 @@
+//plugins/PANEL/reset user.js
 import { listUser, deleteUser, panelReady } from "../../lib/panel.js";
 
 async function handle(sock, messageInfo) {

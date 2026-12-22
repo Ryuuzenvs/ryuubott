@@ -1,3 +1,4 @@
+//plugins/MORE/cek apikey.js
 import ApiAutoresbotModule from "api-autoresbot";
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 import { reply } from "../../lib/utils.js";

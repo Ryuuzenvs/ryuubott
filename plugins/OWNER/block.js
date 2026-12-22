@@ -1,3 +1,4 @@
+//plugins/OWNER/block.js
 import { reply } from '../../lib/utils.js';
 import { findUser, updateUser } from '../../lib/users.js';
 

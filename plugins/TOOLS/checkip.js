@@ -1,3 +1,4 @@
+//plugins/TOOLS/checkip.js
 import ApiAutoresbotModule from "api-autoresbot";
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 

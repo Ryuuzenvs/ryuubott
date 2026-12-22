@@ -1,3 +1,4 @@
+//plugins/ADMIN/resetgc.js
 import { getGroupMetadata } from "../../lib/cache.js";
 import { deleteBadword } from "../../lib/badword.js";
 import { deleteGroup } from "../../lib/group.js";

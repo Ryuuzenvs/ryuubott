@@ -1,3 +1,4 @@
+//plugins/GAMES/tebak hewan.js
 import ApiAutoresbotModule from "api-autoresbot";
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 

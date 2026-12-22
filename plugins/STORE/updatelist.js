@@ -1,3 +1,4 @@
+//plugins/STORE/updatelist.js
 import { updateList, getDataByGroupId } from "../../lib/list.js";
 import { downloadQuotedMedia, downloadMedia } from "../../lib/utils.js";
 import { getGroupMetadata } from "../../lib/cache.js";

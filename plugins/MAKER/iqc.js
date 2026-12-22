@@ -1,3 +1,4 @@
+//plugins/MAKER/iqc.js
 import axios from "axios";
 import config from "../../config.js"; // Tetap diimport jika dibutuhkan oleh sistem core lain
 import mess from "../../strings.js";

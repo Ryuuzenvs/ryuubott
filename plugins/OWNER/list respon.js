@@ -1,3 +1,4 @@
+//plugins/OWNER/list respon.js
 import { getDataByGroupId } from "../../lib/list.js";
 import { sendMessageWithMention } from "../../lib/utils.js";
 

@@ -1,3 +1,4 @@
+//plugins/OWNER/list block.js
 import { readUsers } from "../../lib/users.js";
 import { sendMessageWithMention } from "../../lib/utils.js";
 

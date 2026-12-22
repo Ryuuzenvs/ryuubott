@@ -1,3 +1,4 @@
+//plugins/TOOLS/rantai.js
 import { daftarRantai, MAKS_LANGKAH } from '../../lib/rantaiCommand.js';
 
 const NAMA_JENIS = { image: 'gambar', video: 'video', sticker: 'stiker' };

@@ -1,3 +1,4 @@
+//plugins/GROUP/send limit.js
 import { transferBalance } from '../../lib/users.js';
 import { convertToJid } from '../../lib/utils.js';
 

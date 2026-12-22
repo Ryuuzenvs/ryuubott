@@ -1,3 +1,4 @@
+//plugins/GROUP/info grub.js
 import { getGroupMetadata } from "../../lib/cache.js";
 import { getDb, safeJsonParse } from "../../lib/database.js";
 

@@ -1,3 +1,4 @@
+//plugins/KERANG AJAIB/jadian2.js
 import mess from '../../strings.js';
 import { getGroupMetadata } from '../../lib/cache.js';
 import { logCustom } from '../../lib/logger.js';

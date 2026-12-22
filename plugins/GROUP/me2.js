@@ -1,3 +1,4 @@
+//plugins/GROUP/me2.js
 import { findUser } from '../../lib/users.js';
 import { isOwner, isPremiumUser } from '../../lib/users.js';
 

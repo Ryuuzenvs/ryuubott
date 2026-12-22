@@ -1,3 +1,4 @@
+//plugins/ADMIN/banfitur.js
 import mess from "../../strings.js";
 import { addFiturBlock } from "../../lib/group.js";
 import { getGroupMetadata } from "../../lib/cache.js";

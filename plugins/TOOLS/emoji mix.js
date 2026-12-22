@@ -1,3 +1,4 @@
+//plugins/TOOLS/emoji mix.js
 import { reply, fetchJson, getBuffer } from "../../lib/utils.js";
 import { sendImageAsSticker } from "../../lib/exif.js";
 import sharp from "sharp";

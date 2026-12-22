@@ -1,3 +1,4 @@
+//plugins/ADMIN/list admin.js
 import { sendMessageWithMention } from "../../lib/utils.js";
 import { getGroupMetadata } from "../../lib/cache.js";
 import mess from "../../strings.js";

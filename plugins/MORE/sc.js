@@ -1,3 +1,4 @@
+//plugins/MORE/sc.js
 import { reply } from "../../lib/utils.js";
 import config from "../../config.js";
 

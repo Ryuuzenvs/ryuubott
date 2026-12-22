@@ -1,3 +1,4 @@
+//dashboard/lib/auth.js
 /**
  * auth.js - Login dashboard (password tunggal + cookie bertanda tangan HMAC).
  *

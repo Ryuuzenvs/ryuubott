@@ -1,3 +1,4 @@
+//plugins/TOOLS/cek id gc.js
 import { reply } from "../../lib/utils.js";
 
 async function handle(sock, messageInfo) {

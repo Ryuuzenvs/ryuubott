@@ -1,3 +1,4 @@
+//plugins/GAMES/tebakpemainbola.js
 import ApiAutoresbotModule from 'api-autoresbot';
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 

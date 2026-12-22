@@ -1,3 +1,4 @@
+//plugins/PANEL/status panel.js
 import config from "../../config.js";
 
 import {

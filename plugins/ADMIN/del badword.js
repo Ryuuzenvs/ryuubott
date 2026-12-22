@@ -1,3 +1,4 @@
+//plugins/ADMIN/del badword.js
 import { addBadword, updateBadword, findBadword } from "../../lib/badword.js";
 import { getGroupMetadata } from "../../lib/cache.js";
 import mess from "../../strings.js";

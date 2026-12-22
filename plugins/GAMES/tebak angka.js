@@ -1,3 +1,4 @@
+//plugins/GAMES/tebak angka.js
 import mess from "../../strings.js";
 import { logWithTime } from "../../lib/utils.js";
 import {

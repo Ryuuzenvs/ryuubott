@@ -1,3 +1,4 @@
+//plugins/TOOLS/cek host.js
 import { reply, isURL } from "../../lib/utils.js";
 
 import axios from "axios";

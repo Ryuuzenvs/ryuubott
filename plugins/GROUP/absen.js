@@ -1,3 +1,4 @@
+//plugins/GROUP/absen.js
 import { findAbsen, updateAbsen, createAbsen, sudahAbsen } from "../../lib/absen.js";
 
 async function handle(sock, messageInfo) {

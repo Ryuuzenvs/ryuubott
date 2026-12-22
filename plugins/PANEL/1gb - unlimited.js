@@ -1,3 +1,4 @@
+//plugins/PANEL/1gb - unlimited.js
 import config from "../../config.js";
 import {
   createUser,

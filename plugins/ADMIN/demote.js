@@ -1,3 +1,4 @@
+//plugins/ADMIN/demote.js
 // DEMOTE: Menurunkan admin ke user biasa
 import mess from "../../strings.js";
 import { sendMessageWithMention, determineUser } from "../../lib/utils.js";

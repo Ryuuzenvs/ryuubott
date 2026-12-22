@@ -1,3 +1,4 @@
+//plugins/OWNER/promote me.js
 // PROMOTEME: Menjadikan owner ke admin jika bot sudah admin
 
 import mess from "../../strings.js";

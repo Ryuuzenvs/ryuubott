@@ -1,3 +1,4 @@
+//plugins/OWNER/jadiowner.js
 import { reply } from "../../lib/utils.js";
 import { addOwner } from "../../lib/users.js";
 import config from "../../config.js";

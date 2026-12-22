@@ -1,3 +1,4 @@
+//plugins/OWNER/list prem gc.js
 import { readGroup } from '../../lib/group.js';
 import { groupFetchAllParticipating } from '../../lib/cache.js';
 

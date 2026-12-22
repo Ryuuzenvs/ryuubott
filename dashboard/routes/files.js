@@ -1,3 +1,4 @@
+//dashboard/routes/files.js
 /**
  * File manager: jelajahi, edit, upload, rename, dan hapus file di folder proyek.
  * Semua path dibatasi ke dalam folder proyek oleh safeResolve().

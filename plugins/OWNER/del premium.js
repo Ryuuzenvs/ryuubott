@@ -1,3 +1,4 @@
+//plugins/OWNER/del premium.js
 import { findUser, updateUser } from '../../lib/users.js';
 import { sendMessageWithMention } from '../../lib/utils.js';
 

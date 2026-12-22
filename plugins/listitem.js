@@ -1,3 +1,4 @@
+//plugins/listitem.js
 import { sendMessageWithMention } from "../lib/utils.js";
 
 async function handle(sock, messageInfo) {

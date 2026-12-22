@@ -1,3 +1,4 @@
+//plugins/ADMIN/mute.js
 import { findGroup, updateGroup } from "../../lib/group.js";
 import mess from "../../strings.js";
 import { getGroupMetadata } from "../../lib/cache.js";

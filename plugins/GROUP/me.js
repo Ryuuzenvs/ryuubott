@@ -1,3 +1,4 @@
+//plugins/GROUP/me.js
 import { findUser, isOwner, isPremiumUser, getOwnerDurationDetails } from "../../lib/users_ryuu_helper.js";
 import { getCouple, hitungTotalDurasiCouple } from "../../lib/couple.js";
 import config from "../../config.js";

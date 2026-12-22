@@ -1,3 +1,4 @@
+//plugins/PUSHKONTAK/list gc.js
 import { groupFetchAllParticipating } from "../../lib/cache.js";
 
 async function formatGrup(sock, index, grup) {

@@ -1,3 +1,4 @@
+//plugins/MAKER/stickeraudio.js
 /**
  * .sa — Sticker Audio (sound sticker WhatsApp).
  *

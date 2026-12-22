@@ -1,3 +1,4 @@
+//plugins/ADMIN/gcsider.js
 import { sendMessageWithMention } from '../../lib/utils.js';
 import mess from '../../strings.js';
 import { filterSiderParticipants } from '../../lib/users.js';

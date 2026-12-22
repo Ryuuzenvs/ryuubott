@@ -1,3 +1,4 @@
+//plugins/ADMIN/delete.js
 import mess from '../../strings.js';
 import { getGroupMetadata, pesertaAdalahAdmin, nomorDari } from '../../lib/cache.js';
 

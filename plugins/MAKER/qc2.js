@@ -1,3 +1,4 @@
+//plugins/MAKER/qc2.js
 import ApiAutoresbotModule from 'api-autoresbot';
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 

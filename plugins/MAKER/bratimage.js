@@ -1,3 +1,4 @@
+//plugins/MAKER/bratimage.js
 import ApiAutoresbotModule from 'api-autoresbot';
 
 import config from '../../config.js';

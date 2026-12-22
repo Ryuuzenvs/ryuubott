@@ -1,3 +1,4 @@
+//plugins/ADMIN/kicksider.js
 import mess from "../../strings.js";
 import config from "../../config.js";
 import { filterSiderParticipants } from "../../lib/users.js";

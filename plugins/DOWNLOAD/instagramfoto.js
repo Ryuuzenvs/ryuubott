@@ -1,3 +1,4 @@
+//plugins/DOWNLOAD/instagramfoto.js
 // const { igdl } = require("btch-downloader");
 import { igdl } from "btch-downloader";
 

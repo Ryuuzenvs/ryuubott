@@ -1,3 +1,4 @@
+//plugins/MAKER/wm.js
 import fs from 'fs';
 import { downloadQuotedMedia, downloadMedia } from '../../lib/utils.js';
 import { Sticker, StickerTypes } from 'wa-sticker-formatter';

@@ -1,3 +1,4 @@
+//plugins/ADMIN/reset link grub.js
 import { getGroupMetadata } from "../../lib/cache.js";
 import mess from "../../strings.js";
 

@@ -1,3 +1,4 @@
+//plugins/GROUP/listultah.js
 import { sendMessageWithMention, resolveSendableJid } from '../../lib/utils.js';
 import { getGroupMetadata, nomorDari } from '../../lib/cache.js';
 import { daftarUltahGrup, pindahkanDataLama } from '../../lib/ultahGrup.js';

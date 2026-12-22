@@ -1,3 +1,4 @@
+//plugins/DOWNLOAD/fb.js
 import ApiAutoresbotModule from "api-autoresbot";
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 

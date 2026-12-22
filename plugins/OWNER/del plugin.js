@@ -1,3 +1,4 @@
+//plugins/OWNER/del plugin.js
 import fs from "fs";
 import path from "path";
 import levenshtein from "fast-levenshtein"; // Pastikan untuk menginstal package ini dengan `npm install fast-levenshtein`

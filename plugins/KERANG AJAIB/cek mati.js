@@ -1,3 +1,4 @@
+//plugins/KERANG AJAIB/cek mati.js
 import { sendMessageWithMention, convertToJid, extractNumber } from '../../lib/utils.js';
 
 async function handle(sock, messageInfo) {

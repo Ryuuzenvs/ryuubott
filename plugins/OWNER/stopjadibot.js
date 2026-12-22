@@ -1,3 +1,4 @@
+//plugins/OWNER/stopjadibot.js
 import fs from "fs";
 import path from "path";
 import { determineUser } from "../../lib/utils.js";

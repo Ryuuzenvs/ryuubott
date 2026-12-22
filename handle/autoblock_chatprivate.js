@@ -1,3 +1,4 @@
+//handle/autoblock_chatprivate.js
 const respondedSenders = new Set();
 
 // ====================================

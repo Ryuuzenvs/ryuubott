@@ -1,3 +1,4 @@
+//plugins/TOOLS/ping2.js
 async function handle(sock, messageInfo) {
   const { remoteJid, message } = messageInfo;
 

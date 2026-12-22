@@ -1,3 +1,4 @@
+//plugins/ADMIN/set welcome.js
 import {
   setWelcome,
   setTemplateWelcome,

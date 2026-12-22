@@ -1,3 +1,4 @@
+//plugins/EDITOR/rotate.js
 import fs from "fs";
 import sharp from "sharp";
 import mess from "../../strings.js";

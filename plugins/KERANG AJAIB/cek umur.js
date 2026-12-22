@@ -1,3 +1,4 @@
+//plugins/KERANG AJAIB/cek umur.js
 import moment from "moment"; // pastikan moment sudah diinstall: npm install moment
 
 async function handle(sock, messageInfo) {

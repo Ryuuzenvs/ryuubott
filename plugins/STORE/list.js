@@ -1,3 +1,4 @@
+//plugins/STORE/list.js
 import { proto } from "zapo-js";
 import { getDataByGroupId } from "../../lib/list.js";
 import { applyTemplate } from "../../database/templates/list.js";

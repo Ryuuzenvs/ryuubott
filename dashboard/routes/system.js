@@ -1,3 +1,4 @@
+//dashboard/routes/system.js
 /**
  * Info sistem, statistik, form config, dan pembaca log.
  */

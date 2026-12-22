@@ -1,3 +1,4 @@
+//plugins/OWNER/join.js
 async function handle(sock, messageInfo) {
   const { remoteJid, message, content, sender, prefix, command } = messageInfo;
 

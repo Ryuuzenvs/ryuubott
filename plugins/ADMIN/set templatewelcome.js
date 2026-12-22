@@ -1,3 +1,4 @@
+//plugins/ADMIN/set templatewelcome.js
 import { setTemplateWelcome } from "../../lib/participants.js";
 import { getGroupMetadata } from "../../lib/cache.js";
 import mess from "../../strings.js";

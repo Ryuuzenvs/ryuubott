@@ -1,3 +1,4 @@
+//plugins/ADMIN/kick.js
 import mess from "../../strings.js";
 import config from "../../config.js";
 import { getGroupMetadata } from "../../lib/cache.js";

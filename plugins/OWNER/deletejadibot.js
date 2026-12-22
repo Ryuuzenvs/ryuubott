@@ -1,3 +1,4 @@
+//plugins/OWNER/deletejadibot.js
 import fs from "fs";
 import path from "path";
 

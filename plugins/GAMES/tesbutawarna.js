@@ -1,3 +1,4 @@
+//plugins/GAMES/tesbutawarna.js
 import ApiAutoresbotModule from 'api-autoresbot';
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 

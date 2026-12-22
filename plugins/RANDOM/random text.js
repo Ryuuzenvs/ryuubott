@@ -1,3 +1,4 @@
+//plugins/RANDOM/random text.js
 import ApiAutoresbotModule from "api-autoresbot";
 const ApiAutoresbot = ApiAutoresbotModule.default || ApiAutoresbotModule;
 import config from "../../config.js";

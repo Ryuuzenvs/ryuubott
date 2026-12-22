@@ -1,3 +1,4 @@
+//plugins/ADMIN/clonegc.js
 import { getGroupMetadata, pesertaAdalahAdmin } from '../../lib/cache.js';
 import { isOwner } from '../../lib/users.js';
 import { salinSemuaList } from '../../lib/list.js';

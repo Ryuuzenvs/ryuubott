@@ -1,3 +1,4 @@
+//plugins/OWNER/delpremgrub.js
 import { findGroup, updateGroup } from '../../lib/group.js';
 import { sendMessageWithMention } from '../../lib/utils.js';
 

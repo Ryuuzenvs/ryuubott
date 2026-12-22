@@ -1,3 +1,4 @@
+//handle/badword_pribadi.js
 const on_fitur = false; // Jadikan true untuk mengaktifkan fitur
 
 const badword = ["kontol", "memek", "puki", "babi", "bajingan", "anjing"]; // Kata badword

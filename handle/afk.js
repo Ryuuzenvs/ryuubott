@@ -1,3 +1,4 @@
+//handle/afk.js
 import { resolveUser, claimAfkReturn } from '../lib/users.js';
 import { formatDuration, logTracking, sendMessageWithMention, convertToJid } from '../lib/utils.js'; // Fungsi untuk menghitung durasi waktu
 import { logCustom } from '../lib/logger.js';

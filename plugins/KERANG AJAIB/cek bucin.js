@@ -1,3 +1,4 @@
+//plugins/KERANG AJAIB/cek bucin.js
 import config from '../../config.js';
 import { sendMessageWithMention, extractNumber, convertToJid } from '../../lib/utils.js';
 

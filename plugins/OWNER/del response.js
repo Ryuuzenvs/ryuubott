@@ -1,3 +1,4 @@
+//plugins/OWNER/del response.js
 import { deleteList, getDataByGroupId } from "../../lib/list.js";
 import { deleteCache } from "../../lib/globalCache.js";
 

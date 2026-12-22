@@ -1,3 +1,4 @@
+//plugins/garansi.js
 import fs from "fs";
 const dbPath = "./database/guarantee.json";
 

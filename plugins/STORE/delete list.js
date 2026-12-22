@@ -1,3 +1,4 @@
+//plugins/STORE/delete list.js
 import { deleteList, getDataByGroupId } from "../../lib/list.js";
 import { getGroupMetadata } from "../../lib/cache.js";
 import { deleteCache } from "../../lib/globalCache.js";

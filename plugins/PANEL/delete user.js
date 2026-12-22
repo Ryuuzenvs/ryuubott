@@ -1,3 +1,4 @@
+//plugins/PANEL/delete user.js
 import { deleteUser, saveUser , panelReady } from "../../lib/panel.js";
 
 async function handle(sock, messageInfo) {

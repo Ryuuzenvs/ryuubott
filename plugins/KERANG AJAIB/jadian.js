@@ -1,3 +1,4 @@
+//plugins/KERANG AJAIB/jadian.js
 import mess from "../../strings.js";
 import { getGroupMetadata } from "../../lib/cache.js";
 import { sendMessageWithMention, logTracking } from "../../lib/utils.js";

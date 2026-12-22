@@ -1,3 +1,4 @@
+//plugins/GAMES/tebak bom.js
 import mess from "../../strings.js";
 import {
   addUser,

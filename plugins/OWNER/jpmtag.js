@@ -1,3 +1,4 @@
+//plugins/OWNER/jpmtag.js
 import { groupFetchAllParticipating } from "../../lib/cache.js";
 import { downloadQuotedMedia, downloadMedia } from "../../lib/utils.js";
 import fs from "fs";

@@ -1,3 +1,4 @@
+//plugins/GAMES/math.js
 import mess from "../../strings.js";
 import {
   addUser,

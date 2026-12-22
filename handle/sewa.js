@@ -1,3 +1,4 @@
+//handle/sewa.js
 const ONLY_GC_SEWA = false; // jika true maka grub tanpa sewa tidak akan di respon, jadikan false jika semua grub aktif
 
 import { findSewa } from "../lib/sewa.js";
